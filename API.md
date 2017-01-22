@@ -1,6 +1,12 @@
 **Как получить точки**
+
 `curl -i -H "Accept: application/json" http://localhost:3000/ `
+
 **Как сохранить точку**
-`curl -H "Content-type: application/json" -i -H "Accept: application/json" -X POST -d '{"point":{"latitude":"11.111111","longitude":"22.222222"}}' http://localhost:3000/points`
+
+`curl -H "Content-type: application/json" -i -H "Accept: application/json" -X POST -d '{"point":
+{"latitude":"11.111111","longitude":"22.222222"}}' http://localhost:3000/points`
+
 **Как удалить точку**
+
 `curl -H "Content-type: application/json" -i -H "Accept: application/json" -X DELETE http://localhost:3000/points/16 `
