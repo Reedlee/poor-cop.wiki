@@ -10,3 +10,7 @@
 **Как удалить точку**
 
 `curl -H "Content-type: application/json" -i -H "Accept: application/json" -X DELETE http://localhost:3000/points/16 `
+
+**Как подтвердить точку**
+
+`curl -i -H "Accept: application/json" http://localhost:3000/points/:id/confirm `
