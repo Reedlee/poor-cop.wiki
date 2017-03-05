@@ -12,7 +12,7 @@
 
 
 ### 3. Как удалить точку
-* Отправить DELETE запрос на https://turajol.herokuapp.com/points/16
+* Отправить DELETE запрос на https://turajol.herokuapp.com/points/16/
 `(где 16 это id точки)`
 * header запроса: Accept: application/json, Content-type: application/json
 
