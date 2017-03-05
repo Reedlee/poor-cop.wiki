@@ -1,5 +1,5 @@
 **Как получить точки**
-* Отправить GET запрос на
+## Отправить GET запрос на
 * https://turajol.herokuapp.com/
 * header: "Accept: application/json"
 
