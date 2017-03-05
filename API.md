@@ -1,6 +1,7 @@
 **Как получить точки**
-Отправить GET запрос на
-https://turajol.herokuapp.com/ с header'ом "Accept: application/json"
+* Отправить GET запрос на
+* https://turajol.herokuapp.com/
+* header: "Accept: application/json"
 
 **Как сохранить точку**
 Отправить POST запрос на
