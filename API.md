@@ -1,15 +1,12 @@
 **Как получить точки**
-Отправить GET запрос:
-* Окружение разработчика
-
-`curl -i -H "Accept: application/json" http://localhost:3000/ `
+Отправить GET запрос на
+https://turajol.herokuapp.com/ с header'ом "Accept: application/json"
 
 **Как сохранить точку**
-Отправить POST запрос
-* Окружение разработчика
-
-`curl -H "Content-type: application/json" -i -H "Accept: application/json" -X POST -d '{"point":
-{"latitude":"11.111111","longitude":"22.222222"}}' http://localhost:3000/points`
+Отправить POST запрос на
+https://turajol.herokuapp.com/points
+header: "Accept: application/json, Content-type: application/json"
+body(тело запроса): {"latitude":"11.111111","longitude":"22.222222"}}
 
 **Как удалить точку**
 Отправить DELETE запрос
