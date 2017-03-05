@@ -15,8 +15,9 @@
 
 ## 3. Как удалить точку
 ### Отправить DELETE запрос
-http://localhost:3000/points/16 (16 это id точки)
-
+* http://localhost:3000/points/16
+(где 16 это id точки)
+* header: "Accept: application/json, Content-type: application/json"
 `curl -H "Content-type: application/json" -i -H "Accept: application/json" -X DELETE  `
 
 
