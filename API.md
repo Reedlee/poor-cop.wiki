@@ -3,11 +3,11 @@
 * https://turajol.herokuapp.com/
 * header: "Accept: application/json"
 
-**Как сохранить точку**
-Отправить POST запрос на
-https://turajol.herokuapp.com/points
-header: "Accept: application/json, Content-type: application/json"
-body(тело запроса): {"latitude":"11.111111","longitude":"22.222222"}}
+## Как сохранить точку
+### Отправить POST запрос на
+* https://turajol.herokuapp.com/points
+* header: "Accept: application/json, Content-type: application/json"
+* body(тело запроса): {"latitude":"11.111111","longitude":"22.222222"}}
 
 **Как удалить точку**
 Отправить DELETE запрос
