@@ -2,7 +2,7 @@
 ### Отправить GET запрос на
 * https://turajol.herokuapp.com/
 * header: "Accept: application/json"
-
+##
 
 
 ## 2. Как сохранить точку
@@ -15,16 +15,14 @@
 
 ## 3. Как удалить точку
 ### Отправить DELETE запрос
-* http://localhost:3000/points/16
-(где 16 это id точки)
+* https://turajol.herokuapp.com/points/16
+`(где 16 это id точки)`
 * header: "Accept: application/json, Content-type: application/json"
-`curl -H "Content-type: application/json" -i -H "Accept: application/json" -X DELETE  `
-
 
 
 
 ## 4. Как подтвердить точку
 Отправить GET запрос
-* Окружение разработчика
-
-`curl -i -H "Accept: application/json" http://localhost:3000/points/:id/confirm `
+* https://turajol.herokuapp.com/points/16/confirm/  
+`(где 16 это id точки)`
+* header: "Accept: application/json, Content-type: application/json"
