@@ -3,17 +3,24 @@
 * https://turajol.herokuapp.com/
 * header: "Accept: application/json"
 
+
+
 ## 2. Как сохранить точку
 ### Отправить POST запрос на
 * https://turajol.herokuapp.com/points
 * header: "Accept: application/json, Content-type: application/json"
-* body(тело запроса): {"latitude":"11.111111","longitude":"22.222222"}}
+* body(тело запроса): {point: {"latitude":"11.111111","longitude":"22.222222"}}
+
+
 
 ## 3. Как удалить точку
-Отправить DELETE запрос
+### Отправить DELETE запрос
+http://localhost:3000/points/16 (16 это id точки)
 
-* Окружение разработчика
-`curl -H "Content-type: application/json" -i -H "Accept: application/json" -X DELETE http://localhost:3000/points/16 `
+`curl -H "Content-type: application/json" -i -H "Accept: application/json" -X DELETE  `
+
+
+
 
 ## 4. Как подтвердить точку
 Отправить GET запрос
