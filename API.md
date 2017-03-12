@@ -7,7 +7,7 @@
 ### 2. Как сохранить точку
 * Отправить POST запрос на https://turajol.herokuapp.com/points
 * header запроса: Accept: application/json, Content-type: application/json
-* body запроса: {point: {"latitude":"11.111111","longitude":"22.222222"}}
+* body запроса: {"point": {"latitude":"11.111111","longitude":"22.222222"}}
 
 
 
